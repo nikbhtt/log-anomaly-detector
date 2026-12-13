@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loganomaly"
+version = "0.1.0"
+description = "Find brute-force bursts, impossible travel, scanners and odd clients in SSH and web access logs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "scikit-learn>=1.3"]
+
+[project.scripts]
+loganomaly = "loganomaly.cli:main"
+
+[tool.setuptools]
+packages = ["loganomaly"]
